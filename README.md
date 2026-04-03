@@ -16,7 +16,7 @@ This skill helps you create, debug, and optimize Dify workflow/chatflow YAML fil
 ## Install
 
 ```bash
-claude skill add --from https://github.com/YOUR_USERNAME/dify-workflow-builder
+claude skill add --from https://github.com/Sasori1120/dify-workflow-builder
 ```
 
 After installing, just ask Claude Code to build a Dify workflow and the skill will activate automatically.
